@@ -164,7 +164,7 @@ if not st.session_state.processed:
         minus_7_families = {
             "branchli", "carrés", "carres", "figures", "foiled hearts",
             "mini pralines", "popcorn", "pralines & truffes pre-packed",
-            "snacking", "souvenir", "tablets", "tartufi", "hot chocolate",
+            "snacking", "souvenir", "tablets", "tablet", "tartufi", "hot chocolate",
         }
 
         processed_rows = []
